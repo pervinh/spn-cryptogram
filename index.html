@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPN CRYPTOGRAM SELECTION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<h1>SPN CRYPTOGRAM: Favorite Quotes</h1>
+<h2>Pick a game to play</h2>
+<div id="games"></div>
+
+<script>
+    for (let i = 1; i <= 10; i++) {
+        let btn = document.createElement("button");
+        btn.textContent = Number(i);
+        btn.onclick = function() {
+            window.location.href = "game.html?puzzle=" + i;
+        };
+        document.getElementById("games").appendChild(btn);
+    }
+</script>
