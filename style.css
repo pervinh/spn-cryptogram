@@ -7,11 +7,10 @@ body {
 }
 
 .game-container {
-    width: 1000px;
-    padding: 20px;
+    width: 1500px;
     display: flex;
     flex-wrap: wrap;
-    justify-self: center;
+    margin: 0 auto;
 }
 
 /* Container for all words */
@@ -22,6 +21,7 @@ body {
     row-gap: 25px;
     justify-content: center;
     margin: 40px 0;
+    align-items: center;
 }
 
 /* Container for an individual word */
@@ -73,7 +73,7 @@ body {
 
 /* Buttons */
 .button-container {
-    width: 1000px;
+    width: 1500px;
     display: flex;
     justify-content: center;
     justify-self: center;
